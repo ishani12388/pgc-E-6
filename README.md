@@ -1,5 +1,7 @@
 # Experiment 6: CUDA Memory Optimization
 
+Ishani Goudar
+
 ## Aim
 To study how the way a GPU reads and writes memory affects its speed, using matrix transpose and matrix multiplication.
 
